@@ -176,8 +176,9 @@ def stage_range(ref, o, w=(0.5, 0.5), link="output", tol=1e-12):
 
 
 def co2_slack_range(ref, o, w=(0.5, 0.5), link="output", tol=1e-9):
-    """Smallest and largest CO2 slack (original units) over the optimal face of the regular
-    program. With u = v / t, the face {c.v <= rho*, constraints} becomes the LP
+    """Smallest and largest CO2 slack (original units) over the near optimal set of the regular
+    program, the feasible solutions whose objective is at most rho* (1 + tol). With u = v / t,
+    the set {c.v <= rho* (1 + tol), constraints} becomes the LP
     {u[t] = 1, den.u = tau, homogeneous rows of A_eq u = 0, c.u <= rho* tau, u, tau >= 0},
     and u[sb] is the CO2 slack, so its bounds are two linear programs."""
     c, A_ub, b_ub, A_eq, b_eq, bounds, P = _build(ref, o, w, False, link)

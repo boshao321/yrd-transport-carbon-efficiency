@@ -92,7 +92,7 @@ readme = pd.DataFrame({"Supplementary Data S1": [
     "including the p values of the effects of ln BU. Sheet GSA_Sobol: first order (S1) and total (ST) Sobol indices.",
     "Sheet Run_settings: software versions, solver settings and the command that reproduces the analysis.",
     "Monetary values are deflated with the World Bank GDP deflator for China (2009 = 1).",
-    "The Python code that reproduces the analysis is provided in the same repository (run_from_processed.py)."]})
+    "The Python code that reproduces the analysis accompanies this file; run_from_processed.py reproduces the results from the processed data."]})
 
 # spatial weight matrices (row standardized, as used in the models) and the GSA outputs
 names = [EN[c] for c in pd.read_csv(C.DATA / "cities.csv")["city"]]
@@ -120,26 +120,26 @@ run = pd.DataFrame({"Item": [
     "method highs (dual simplex with presolve, interior point and dual simplex without presolve as fallbacks); "
     "primal and dual feasibility tolerances 1e-7 (HiGHS defaults); every program returned status 0",
     "each variable divided by its value for the evaluated DMU, so all LP coefficients are of order one",
-    "objective capped at the optimum times (1 + 1e-9); minimum and maximum of the slack on that face",
+    "near optimal set: feasible solutions whose objective is at most the optimum times (1 + 1e-9); minimum and maximum of the slack over that set",
     "SDM with city and year fixed effects, maximum likelihood after removing city and year means; "
     "SLX by least squares after the same transformation",
     "2000 draws from the asymptotic distribution of the estimates, random seed 20261106; 95% intervals are the 2.5th and 97.5th percentiles",
     "full factorial design of 1296 specifications; Sobol indices computed exactly from the design (sheets GSA_runs and GSA_Sobol)",
     "python run_all.py runs every step from the raw files to the tables (about 25 minutes on two cores)",
-    "provided in the repository; python run_from_processed.py reproduces the results from the processed data"]})
+    "python run_from_processed.py reproduces the results from the processed data in this file"]})
 
 out = C.OUT / "Supplementary_Data_S1.xlsx"
 with pd.ExcelWriter(out, engine="openpyxl") as xw:
-    readme.to_excel(xw, "README", index=False)
-    inp.to_excel(xw, "DEA_inputs", index=False)
-    au.to_excel(xw, "Corrections", index=False)
-    ef.to_excel(xw, "Efficiency", index=False)
-    cov.to_excel(xw, "Covariates", index=False)
+    readme.to_excel(xw, sheet_name="README", index=False)
+    inp.to_excel(xw, sheet_name="DEA_inputs", index=False)
+    au.to_excel(xw, sheet_name="Corrections", index=False)
+    ef.to_excel(xw, sheet_name="Efficiency", index=False)
+    cov.to_excel(xw, sheet_name="Covariates", index=False)
     for sh, w_ in Wsheets.items():
-        w_.to_excel(xw, sh)
-    gsa.to_excel(xw, "GSA_runs", index=False)
-    sob.to_excel(xw, "GSA_Sobol", index=False)
-    run.to_excel(xw, "Run_settings", index=False)
+        w_.to_excel(xw, sheet_name=sh)
+    gsa.to_excel(xw, sheet_name="GSA_runs", index=False)
+    sob.to_excel(xw, sheet_name="GSA_Sobol", index=False)
+    run.to_excel(xw, sheet_name="Run_settings", index=False)
 
 wb = load_workbook(out)
 for ws in wb.worksheets:

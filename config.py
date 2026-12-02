@@ -17,7 +17,13 @@ SRC_ENERGY = RAWDB / "各城市-能源消费数据（2000-2022年）.xlsx"
 SRC_WORDS = RAWDB / "环保词频和-地级市.xlsx"
 SRC_CITYPANEL = RAWDB / "中国城市统计面板数据2000-2021年(2).xlsx"
 SRC_DEFLATOR = HERE / "external" / "wb_gdp_deflator_CHN.csv"   # World Bank NY.GDP.DEFL.ZS, see external/README_external.txt
-SRC_SHP = RAWDB / "D097分行业碳排放数据/D097分行业碳排放数据/Shp格式/运输_市.shp"
+SRC_SHP = RAWDB / "D097分行业碳排放数据/D097分行业碳排放数据/Shp格式/运输_市.shp"   # city polygons for the weight matrices
+# Base map files used only to draw the maps (cities, provinces, boundary lines)
+SRC_GS = RAWDB / "天地图行政区划_GS20264921"
+SRC_MAP = SRC_GS / "中国_市_面_GS20264921.shp"
+SRC_PROV = SRC_GS / "中国_省_面_GS20264921.shp"
+SRC_LINES = SRC_GS / "中国_境界线_GS20264921.shp"
+MAP_ENCODING = "gbk"
 
 DATA = HERE / "data"
 OUT = HERE / "output"

@@ -29,6 +29,9 @@ for c in C.ZHOUSHAN_LINKS:
 assert (A.sum(1) > 0).all() and np.allclose(A, A.T) and np.trace(A) == 0
 
 cent = np.c_[gp.geometry.centroid.x, gp.geometry.centroid.y] / 1000.0
+# polygon centroids (UTM 50N, m), used for the standard deviational ellipses in step 6
+pd.DataFrame({"code": g["code"], "city": g["name"], "x": gp.geometry.centroid.x.round(4),
+              "y": gp.geometry.centroid.y.round(4)}).to_csv(C.DATA / "city_centroids.csv", index=False, encoding="utf-8-sig")
 D = np.sqrt(((cent[:, None, :] - cent[None, :, :]) ** 2).sum(-1))
 Wd = np.where(D > 0, 1.0 / np.where(D > 0, D, 1), 0.0)
 
