@@ -1,0 +1,46 @@
+﻿variable,city,year,note,action
+Env,湖州市,2009,missing in source,linear interpolation within city
+Env,湖州市,2010,missing in source,linear interpolation within city
+Env,池州市,2013,missing in source,linear interpolation within city
+Env,湖州市,2013,missing in source,linear interpolation within city
+Env,池州市,2018,missing in source,linear interpolation within city
+Ind,南京市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,南通市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,台州市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,合肥市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,嘉兴市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,宁波市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,安庆市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,宣城市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,常州市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,扬州市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,无锡市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,杭州市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,池州市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,泰州市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,湖州市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,滁州市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,盐城市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,绍兴市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,舟山市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,芜湖市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,苏州市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,金华市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,铜陵市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,镇江市,2017,secondary VA missing in all sources,linear interpolation within city
+Ind,马鞍山市,2017,secondary VA missing in all sources,linear interpolation within city
+BU,上海市,2013,built-up area missing in source,log-linear interpolation within city
+BU,上海市,2014,built-up area missing in source,log-linear interpolation within city
+BU,上海市,2015,built-up area missing in source,log-linear interpolation within city
+Agg,安庆市,2009,compiled 1.0146,formula on compiled VA gives 0.8955
+Agg,安庆市,2010,compiled 0.8508,formula on compiled VA gives 0.7346
+Agg,安庆市,2011,compiled 0.7583,formula on compiled VA gives 0.6877
+Agg,安庆市,2012,compiled 0.7386,formula on compiled VA gives 0.6770
+Agg,安庆市,2013,compiled 0.7496,formula on compiled VA gives 0.7003
+Agg,安庆市,2014,compiled 0.7545,formula on compiled VA gives 0.7156
+Agg,安庆市,2015,compiled 0.7592,formula on compiled VA gives 0.7350
+Agg,安庆市,2016,compiled 0.7341,formula on compiled VA gives 0.7355
+Agg,安庆市,2017,compiled 0.7080,formula on compiled VA gives 0.7210
+Agg,安庆市,2018,compiled 0.6531,formula on compiled VA gives 0.6436
+Agg,安庆市,2019,compiled 1.3454,formula on compiled VA gives 1.3998
+Env,all,all,compiled sheet equals the city's own source value in 11/281 obs,Env taken from the source file (词频频率)

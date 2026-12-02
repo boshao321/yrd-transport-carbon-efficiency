@@ -1,0 +1,102 @@
+﻿variable,city,year,compiled,source,action
+L,25 cities,2020,value = 2 x previous year - year before (linear extrapolation),,outside sample
+L,25 cities,2021,value = 2 x previous year - year before (linear extrapolation),,outside sample
+L,25 cities,2022,value = 2 x previous year - year before (linear extrapolation),,outside sample
+Z1,6 cities,2021,value = 2 x previous year - year before (linear extrapolation),,outside sample
+Z1,11 cities,2022,value = 2 x previous year - year before (linear extrapolation),,outside sample
+Z2,24 cities,2021,value = 2 x previous year - year before (linear extrapolation),,outside sample
+Y,4 cities,2020,value = 2 x previous year - year before (linear extrapolation),,outside sample
+Y,7 cities,2021,value = 2 x previous year - year before (linear extrapolation),,outside sample
+Y,4 cities,2022,value = 2 x previous year - year before (linear extrapolation),,outside sample
+C,南京市,2009,540175.0625,4150081.84375,replaced by source value (D097 运输_市)
+C,南京市,2010,597615.55078125,4577818.34375,replaced by source value (D097 运输_市)
+C,南京市,2011,657244.05859375,5024759.5,replaced by source value (D097 运输_市)
+C,南京市,2012,721159.5703125,5548081.46875,replaced by source value (D097 运输_市)
+C,南京市,2013,775633.48046875,6001405.125,replaced by source value (D097 运输_市)
+C,南京市,2014,808928.015625,6249379.65625,replaced by source value (D097 运输_市)
+C,南京市,2015,888324.359375,6753111.3125,replaced by source value (D097 运输_市)
+C,南京市,2016,896974.140625,6896070.5625,replaced by source value (D097 运输_市)
+C,南京市,2017,919209.734375,7152707.5625,replaced by source value (D097 运输_市)
+C,南京市,2018,1006492.8984375,7731710.1875,replaced by source value (D097 运输_市)
+C,南京市,2019,992805.90625,7669462.375,replaced by source value (D097 运输_市)
+E,all,all,286/286 city energy match source,286/286 equal city energy x VA/GDP,check only
+E,all,all,"city energy x transport VA / GDP (compiled, kept as E_va)",city energy x transport share of energy-related CO2 (E_co2),main series: E_co2; mean transport share 0.101 (CO2) vs 0.039 (VA)
+L,all,all,transport employment (10k persons),286/286 match within 0.5%,check only
+GDP,all,all,GDP (100m yuan),260/260 match within 0.5%,check only
+Z3,all,all,total freight volume (10k t),156/156 match within 0.5%,check only
+K,all,all,city total fixed-asset investment (100m yuan),178/208 match within 0.5%,check only
+K,镇江市,2018,938.4409,1636.5727361104375,"spike (0.35x local median), log-linear interpolation"
+H,南通市,2014,188094.0,18103.67186512173,"spike (10.39x local median), log-linear interpolation"
+Z1,台州市,2018,18307800.0,5837033.739590685,"spike (10.09x local median), log-linear interpolation"
+Z1,安庆市,2018,4495296.0,2387810.603079105,"spike (2.19x local median), log-linear interpolation"
+Z1,舟山市,2018,35042443.0,10557854.991662616,"spike (11.79x local median), log-linear interpolation"
+Z2,合肥市,2014,183374.0,61379.668816310776,"spike (2.99x local median), log-linear interpolation"
+Z2,宣城市,2016,63796.0,38250.653506712464,"spike (2.41x local median), log-linear interpolation"
+Z2,宣城市,2017,24541.0,51202.53696204973,"spike (0.37x local median), log-linear interpolation"
+Z2,池州市,2014,87581.0,9428.748379291917,"spike (10.07x local median), log-linear interpolation"
+L,all cities,2013,common break: median growth 1.271 vs usual 1.011,,ratio-spliced in main data
+E,all cities,2010,common break: median growth 1.38 vs usual 1.075,,ratio-spliced in main data
+Z3,all cities,2015,common break: median growth 0.56 vs usual 1.072,,ratio-spliced in main data
+P,all cities,2014,common break: median growth 0.68 vs usual 0.975,,ratio-spliced in main data
+E_va,all cities,2010,common break: median growth 1.293 vs usual 1.003,,ratio-spliced in main data
+Y,合肥市,2018,level break 1.93x,,ratio-spliced in main data
+Y,安庆市,2019,level break 2.6x,,ratio-spliced in main data
+Y,宣城市,2019,level break 1.99x,,ratio-spliced in main data
+Y,池州市,2019,level break 1.88x,,ratio-spliced in main data
+Y,滁州市,2019,level break 2.36x,,ratio-spliced in main data
+Y,芜湖市,2019,level break 1.79x,,ratio-spliced in main data
+H,合肥市,2011,level break 1.76x,,ratio-spliced in main data
+H,芜湖市,2011,level break 1.83x,,ratio-spliced in main data
+H,铜陵市,2015,level break 2.94x,,ratio-spliced in main data
+H,马鞍山市,2011,level break 2.29x,,ratio-spliced in main data
+Z1,南通市,2010,level break 0.36x,,ratio-spliced in main data
+Z1,台州市,2019,level break 3.22x,,ratio-spliced in main data
+Z1,台州市,2018,level break 3.22x,,ratio-spliced in main data
+Z1,台州市,2010,level break 0.14x,,ratio-spliced in main data
+Z1,合肥市,2015,level break 0.46x,,ratio-spliced in main data
+Z1,安庆市,2010,level break 0.46x,,ratio-spliced in main data
+Z1,无锡市,2015,level break 2.02x,,ratio-spliced in main data
+Z1,池州市,2019,level break 9.05x,,ratio-spliced in main data
+Z1,池州市,2015,level break 0.41x,,ratio-spliced in main data
+Z1,泰州市,2015,level break 2.01x,,ratio-spliced in main data
+Z1,舟山市,2019,level break 3.55x,,ratio-spliced in main data
+Z1,舟山市,2018,level break 3.55x,,ratio-spliced in main data
+Z1,金华市,2013,level break 0.33x,,ratio-spliced in main data
+Z1,铜陵市,2014,level break 0.34x,,ratio-spliced in main data
+Z1,马鞍山市,2019,level break 0.41x,,ratio-spliced in main data
+Z2,南京市,2013,level break 4.1x,,ratio-spliced in main data
+Z2,南通市,2013,level break 2.08x,,ratio-spliced in main data
+Z2,合肥市,2016,level break 6.41x,,ratio-spliced in main data
+Z2,宁波市,2016,level break 7.01x,,ratio-spliced in main data
+Z2,安庆市,2018,level break 2.07x,,ratio-spliced in main data
+Z2,宣城市,2014,level break 1.76x,,ratio-spliced in main data
+Z2,常州市,2013,level break 2.5x,,ratio-spliced in main data
+Z2,扬州市,2013,level break 1.91x,,ratio-spliced in main data
+Z2,无锡市,2013,level break 3.32x,,ratio-spliced in main data
+Z2,池州市,2017,level break 3.06x,,ratio-spliced in main data
+Z2,滁州市,2018,level break 1.97x,,ratio-spliced in main data
+Z2,舟山市,2015,level break 0.49x,,ratio-spliced in main data
+Z2,芜湖市,2015,level break 3.31x,,ratio-spliced in main data
+Z2,苏州市,2011,level break 2.26x,,ratio-spliced in main data
+Z2,铜陵市,2019,level break 1.81x,,ratio-spliced in main data
+Z2,铜陵市,2016,level break 2.51x,,ratio-spliced in main data
+Z2,镇江市,2013,level break 2.16x,,ratio-spliced in main data
+Z2,马鞍山市,2018,level break 2.24x,,ratio-spliced in main data
+P,南京市,2013,level break 0.25x,,ratio-spliced in main data
+P,南通市,2013,level break 0.46x,,ratio-spliced in main data
+P,嘉兴市,2016,level break 0.34x,,ratio-spliced in main data
+P,宁波市,2016,level break 0.51x,,ratio-spliced in main data
+P,安庆市,2015,level break 0.37x,,ratio-spliced in main data
+P,宣城市,2016,level break 0.5x,,ratio-spliced in main data
+P,常州市,2013,level break 0.42x,,ratio-spliced in main data
+P,常州市,2011,level break 0.52x,,ratio-spliced in main data
+P,扬州市,2013,level break 0.53x,,ratio-spliced in main data
+P,无锡市,2013,level break 0.31x,,ratio-spliced in main data
+P,池州市,2016,level break 0.43x,,ratio-spliced in main data
+P,滁州市,2017,level break 0.52x,,ratio-spliced in main data
+P,绍兴市,2016,level break 0.3x,,ratio-spliced in main data
+P,苏州市,2013,level break 0.57x,,ratio-spliced in main data
+P,镇江市,2013,level break 0.38x,,ratio-spliced in main data
+P,马鞍山市,2016,level break 0.53x,,ratio-spliced in main data
+P,马鞍山市,2012,level break 2.46x,,ratio-spliced in main data
+"K, Y, Z2",all,all,current prices,constant 2009 prices,deflated with the World Bank GDP deflator for China (NY.GDP.DEFL.ZS)
